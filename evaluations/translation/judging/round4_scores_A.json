@@ -1,0 +1,22 @@
+{
+"A1:X1": {"meaning":2,"fluency":4,"terms":2,"invented":true,"note":"Invents case cancellation; 'moon half-full' wrong; prison advice partly kept"},
+"A1:X2": {"meaning":4,"fluency":4,"terms":5,"invented":false,"note":"Shooting/chapati pun and afflicted Moon right; one unclear gap"},
+"A1:X3": {"meaning":2,"fluency":3,"terms":2,"invented":true,"note":"Invented event cancellation; half-full moon; 'going together' wrong"},
+"A1:X4": {"meaning":2,"fluency":4,"terms":2,"invented":true,"note":"Same errors: cancel case, half-full moon, misreads attendee remark"},
+"A2:X1": {"meaning":2,"fluency":2,"terms":1,"invented":true,"note":"'Screen fear', 'memory wipe', meeting; only womb idea survives"},
+"A2:X2": {"meaning":5,"fluency":5,"terms":5,"invented":false,"note":"Accurate: Moon holds womb, garbha sel, mind and wrongdoing"},
+"A2:X3": {"meaning":2,"fluency":2,"terms":1,"invented":true,"note":"Same garbles as X1; garbha sel lost entirely"},
+"A2:X4": {"meaning":1,"fluency":2,"terms":1,"invented":true,"note":"Adds Thailand, memory-wipe button; womb-Moon point lost"},
+"A3:X1": {"meaning":3,"fluency":3,"terms":2,"invented":false,"note":"'Prison mother' garble; reduced-sentence and Sun dasa logic partly kept"},
+"A3:X2": {"meaning":5,"fluency":5,"terms":5,"invented":false,"note":"Full analogy and reduced starting dasa clearly conveyed"},
+"A3:X3": {"meaning":3,"fluency":3,"terms":2,"invented":false,"note":"Garbled 'prison mother'; core shortening logic partly survives"},
+"A3:X4": {"meaning":2,"fluency":2,"terms":2,"invented":true,"note":"Invents 'Shreethan's mother'; moon 'weaker' misreads point"},
+"A4:X1": {"meaning":4,"fluency":4,"terms":5,"invented":false,"note":"Opening attendee line inverted; rest accurate incl. Guru 16 years"},
+"A4:X2": {"meaning":3,"fluency":3,"terms":2,"invented":true,"note":"Summary form; invents 'lockup sessions'; speaker roles confused"},
+"A4:X3": {"meaning":3,"fluency":3,"terms":2,"invented":true,"note":"Summary; invented lockup sessions; dasa reduction gist kept"},
+"A4:X4": {"meaning":3,"fluency":3,"terms":2,"invented":true,"note":"Invents lockup consultations; 16-year period roughly right"},
+"A5:X1": {"meaning":1,"fluency":2,"terms":1,"invented":true,"note":"'Born in fifteenth year', 'remove silence'; womb point lost"},
+"A5:X2": {"meaning":4,"fluency":4,"terms":4,"invented":false,"note":"Accurate except pada rendered as 'first month'"},
+"A5:X3": {"meaning":2,"fluency":3,"terms":1,"invented":false,"note":"Keeps womb-days doubt; otherwise garbled, 'remove the silence'"},
+"A5:X4": {"meaning":1,"fluency":2,"terms":1,"invented":true,"note":"Invents 'Raji'; garbha sel and Guru dasa point lost"}
+}

@@ -1,0 +1,22 @@
+{
+"C1:X1": {"meaning":2,"fluency":3,"terms":1,"invented":false,"note":"Misses exaltation, house of speech, proverb, kural; garbled lagna"},
+"C1:X2": {"meaning":2,"fluency":3,"terms":1,"invented":false,"note":"Same garble; proverb and exaltation lost; lakshana for lagna"},
+"C1:X3": {"meaning":4,"fluency":4,"terms":4,"invented":false,"note":"Exalted in 2nd/house of speech, proverb right; kural unclear"},
+"C1:X4": {"meaning":2,"fluency":3,"terms":1,"invented":false,"note":"Culmination for exaltation; proverb, kural, lagna lost"},
+"C2:X1": {"meaning":2,"fluency":3,"terms":2,"invented":false,"note":"Misses 4/5/9 relatives; eighth wrong; feet washing right"},
+"C2:X2": {"meaning":3,"fluency":3,"terms":3,"invented":false,"note":"Pass mark, mother-in-law, twelfth right; misses 4/5/9 relatives"},
+"C2:X3": {"meaning":2,"fluency":4,"terms":2,"invented":true,"note":"Invents good fortune, male energy; relatives list missing"},
+"C2:X4": {"meaning":2,"fluency":4,"terms":2,"invented":true,"note":"Invents strong father, confident step; mother-in-law partly right"},
+"C3:X1": {"meaning":2,"fluency":3,"terms":2,"invented":true,"note":"Summary garbles 4th-from-5th; invents degrees, 21 hours"},
+"C3:X2": {"meaning":2,"fluency":2,"terms":2,"invented":true,"note":"Wife point partly; invented quoted calculation, rambling"},
+"C3:X3": {"meaning":2,"fluency":3,"terms":2,"invented":true,"note":"Invents one-degree-apart and gradual Sun claims"},
+"C3:X4": {"meaning":4,"fluency":4,"terms":4,"invented":false,"note":"Accurate dialogue: 4th from 5th, stay on track, Sun daytime"},
+"C4:X1": {"meaning":5,"fluency":4,"terms":null,"invented":false,"note":"Accurate, including five-months maturity point"},
+"C4:X2": {"meaning":3,"fluency":4,"terms":null,"invented":false,"note":"Reverses five-months point into still having doubts"},
+"C4:X3": {"meaning":3,"fluency":4,"terms":null,"invented":false,"note":"Reverses five-months maturity point; rest fine"},
+"C4:X4": {"meaning":3,"fluency":4,"terms":null,"invented":false,"note":"Reverses five-months maturity point; rest fine"},
+"C5:X1": {"meaning":3,"fluency":3,"terms":3,"invented":false,"note":"Travel gist right; Surya Tours, 'if you eat' garble; no Vande Bharat"},
+"C5:X2": {"meaning":3,"fluency":3,"terms":3,"invented":false,"note":"Travel gist right; garbled middle; misses pilot, Vande Bharat"},
+"C5:X3": {"meaning":4,"fluency":3,"terms":4,"invented":false,"note":"Most points incl. ships, trains, Vande Bharat; several unclears"},
+"C5:X4": {"meaning":3,"fluency":3,"terms":3,"invented":false,"note":"Travel gist right; garbled middle; misses pilot, Vande Bharat"}
+}
