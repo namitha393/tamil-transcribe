@@ -20,6 +20,9 @@ ABOUT = {
     "indictrans2-200M-paragraph": "IndicTrans2 distilled 200M, offline; whole paragraph in one go (max 256 tokens).",
     "indictrans2-1B-sentences": "IndicTrans2 1B (AI4Bharat, MIT), offline, half precision; one sentence at a time. Stopped after 5 units (memory).",
     "indictrans2-1B-paragraph": "IndicTrans2 1B, offline, half precision; whole paragraph in one go. Stopped after 5 units (memory).",
+    "sarvam-translate-4bit-paragraph": "Sarvam-Translate 4B, 4-bit GGUF (Q4_K_M) on llama.cpp, offline on the Mac; whole paragraph; ~4 s/paragraph, peak 3.5 GB.",
+    "gemma3-4b-4bit-paragraph": "Gemma 3 4B (Google QAT 4-bit) on llama.cpp, offline; whole paragraph with the cloud LLM's instructions; ~5 s/paragraph, peak 4.0 GB.",
+    "qwen3.5-4b-4bit-paragraph": "Qwen3.5 4B 4-bit (Q4_K_M) on llama.cpp, offline; whole paragraph with the cloud LLM's instructions, thinking off; ~4.7 s/paragraph, peak 4.1 GB.",
     "vaani-t2t-sentences": "gemma4-e2b-vaani-t2t (ARTPARK/IISc, Gemma licence), offline; one sentence at a time.",
     "vaani-t2t-paragraph": "gemma4-e2b-vaani-t2t, offline; whole paragraph in one go.",
 }

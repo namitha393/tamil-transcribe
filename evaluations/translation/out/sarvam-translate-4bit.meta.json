@@ -1,0 +1,6 @@
+{
+ "model": "mradermacher/sarvam-translate-GGUF/sarvam-translate.Q4_K_M.gguf",
+ "file_gb": 2.49,
+ "peak_server_rss_gb": 3.49,
+ "seconds_per_paragraph": 4.0
+}
